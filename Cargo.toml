@@ -1,0 +1,8 @@
+[package]
+name = "calamars-cranelift"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+calamars_core = { git = "https://codeberg.org/calamars/calamars-front.git", rev = "925629920611edc0ae9a23d2e7320f48f59ba8fc" }
+ir = { git = "https://codeberg.org/calamars/calamars-front.git", rev = "925629920611edc0ae9a23d2e7320f48f59ba8fc", package = "ir" }
