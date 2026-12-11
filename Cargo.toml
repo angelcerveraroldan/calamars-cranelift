@@ -4,5 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-calamars_core = { git = "https://codeberg.org/calamars/calamars-front.git", rev = "925629920611edc0ae9a23d2e7320f48f59ba8fc" }
-ir = { git = "https://codeberg.org/calamars/calamars-front.git", rev = "925629920611edc0ae9a23d2e7320f48f59ba8fc", package = "ir" }
+cmir = { git = "https://codeberg.org/calamars/calamars-front.git", rev = "0d4997a1753076af38188dbfae808ace36f4fe8b", package = "ir" }
+ccore = { git = "https://codeberg.org/calamars/calamars-front.git", rev = "0d4997a1753076af38188dbfae808ace36f4fe8b", package = "calamars_core" }
+front = { git = "https://codeberg.org/calamars/calamars-front.git", rev = "0d4997a1753076af38188dbfae808ace36f4fe8b" }
+cranelift-codegen = "0.138.1"
+cranelift-frontend = "0.138.1"
+cranelift-module = "0.138.1"
+cranelift-jit = "0.138.1"
+cranelift-object = "0.138.1"
+cranelift-native = "0.138.1"
